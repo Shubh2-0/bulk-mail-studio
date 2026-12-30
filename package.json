@@ -1,0 +1,26 @@
+{
+  "name": "modern-email-sender",
+  "version": "1.0.0",
+  "description": "Modern email sender application with React frontend and Node.js backend",
+  "scripts": {
+    "install-all": "npm install && cd backend && npm install && cd ../frontend && npm install",
+    "dev": "concurrently \"npm run backend\" \"npm run frontend\"",
+    "backend": "cd backend && npm run dev",
+    "frontend": "cd frontend && npm run dev",
+    "start": "concurrently \"npm run backend\" \"npm run frontend\"",
+    "build": "cd frontend && npm run build",
+    "preview": "cd frontend && npm run preview"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "keywords": [
+    "email",
+    "sender",
+    "react",
+    "nodejs",
+    "express"
+  ],
+  "author": "Shubham Bhati",
+  "license": "MIT"
+}
